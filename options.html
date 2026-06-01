@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Extension Options</title>
+    <link rel="stylesheet" href="options.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="options-theme">
+    <div class="options-container">
+        <h1>Gaming Settings</h1>
+        <div class="setting-item">
+            <label>Wallpaper Quality</label>
+            <select id="quality-select">
+                <option value="high">High (4K/8K)</option>
+                <option value="medium">Medium (1080p)</option>
+                <option value="low">Low (720p)</option>
+            </select>
+        </div>
+        <div class="setting-item">
+            <label>Auto-Change Wallpaper</label>
+            <input type="checkbox" id="auto-change">
+        </div>
+        <div class="setting-item">
+            <label>Theme</label>
+            <select id="theme-select">
+                <option value="dark">Gaming Dark</option>
+                <option value="neon">Ultra Neon</option>
+            </select>
+        </div>
+        <button id="save-settings" class="neon-btn">Save Configurations</button>
+    </div>
+    <script src="options.js"></script>
+</body>
+
+</html>

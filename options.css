@@ -1,0 +1,61 @@
+/* options.css */
+body.options-theme {
+    background: #0d0d0d;
+    color: white;
+    font-family: 'Orbitron', sans-serif;
+    padding: 50px;
+    display: flex;
+    justify-content: center;
+}
+
+.options-container {
+    background: #151515;
+    padding: 40px;
+    border-radius: 15px;
+    border: 1px solid #00ff66;
+    width: 400px;
+    box-shadow: 0 0 20px rgba(0, 255, 102, 0.2);
+}
+
+h1 {
+    color: #00ff66;
+    margin-bottom: 30px;
+    font-size: 24px;
+}
+
+.setting-item {
+    margin-bottom: 25px;
+}
+
+.setting-item label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #aaa;
+}
+
+select,
+input[type="checkbox"] {
+    background: #252525;
+    color: white;
+    border: 1px solid #333;
+    padding: 10px;
+    border-radius: 5px;
+    width: 100%;
+}
+
+.neon-btn {
+    background: #00ff66;
+    color: black;
+    border: none;
+    padding: 15px;
+    width: 100%;
+    cursor: pointer;
+    font-weight: 700;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.neon-btn:hover {
+    box-shadow: 0 0 15px #00ff66;
+}

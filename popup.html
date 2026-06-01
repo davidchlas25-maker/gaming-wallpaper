@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaming Wallpapers</title>
+    <link rel="stylesheet" href="popup.css">
+    <!-- Google Fonts for modern gaming look -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body class="gaming-theme">
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar">
+            <div class="logo">
+                <img src="icons/icon128.png" alt="Logo">
+                <span>G-WALLS</span>
+            </div>
+            <ul class="nav-links">
+                <li class="active" data-tab="library">
+                    <span class="icon">🖼️</span> Library
+                </li>
+                <li data-tab="categories">
+                    <span class="icon">📁</span> Categories
+                </li>
+                <li data-tab="favorites">
+                    <span class="icon">⭐</span> Favorites
+                </li>
+                <li data-tab="settings">
+                    <span class="icon">⚙️</span> Settings
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <header>
+                <div class="search-bar">
+                    <input type="text" id="wallpaper-search" placeholder="Search wallpapers (Cyberpunk, Valorant, etc.)">
+                    <button id="search-btn">🔍</button>
+                </div>
+            </header>
+
+            <div class="content-body" id="content-area">
+                <!-- Wallpapers will be loaded here dynamically -->
+                <div class="section-title">
+                    <h2 id="current-category">Trending Wallpapers</h2>
+                    <div class="filters">
+                        <span class="filter-chip active">All</span>
+                        <span class="filter-chip">Cyberpunk</span>
+                        <span class="filter-chip">Esports</span>
+                        <span class="filter-chip">Minimal</span>
+                    </div>
+                </div>
+
+                <div class="wallpaper-grid" id="wallpaper-grid">
+                    <!-- Dynamic Wallpapers -->
+                    <div class="loading-spinner">Loading gaming goodness...</div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Wallpaper Details Modal -->
+    <div id="wallpaper-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-layout">
+                <div class="modal-preview">
+                    <img id="modal-img" src="" alt="Wallpaper Preview">
+                </div>
+                <div class="modal-info">
+                    <h3 id="modal-title">Wallpaper Title</h3>
+                    <div class="meta-info">
+                        <p>Category: <span id="modal-category">FPS</span></p>
+                        <p>Resolution: <span id="modal-resolution">3840 x 2160</span></p>
+                    </div>
+                    <div class="actions">
+                        <button class="btn-primary neon-btn" id="set-bg-btn">Set as Background</button>
+                        <button class="btn-secondary neon-btn" id="download-btn">Download Full Res</button>
+                        <button class="btn-fav" id="fav-btn">❤️ Add to Favorites</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
